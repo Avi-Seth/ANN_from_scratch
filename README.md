@@ -1,6 +1,10 @@
 # ANN From Scratch
 Attempt at understanding and replicating a neural network by building one completely from scratch in pure Python, without ANY libraries (including AI libraries or math libraries). e^x is approximated with a 30-term Taylor series and evaluated using synthetic division. The goal of the project is to learn, not to produce a practical industry tool.
 
+## Contributions and AI use
+
+I wrote all the code in this repository (nn.py) myself, without AI assistance. This README was drafted with help from Claude Opus (Anthropic) and edited by me.
+
 ## How it works
 
 ```python
